@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Alfredo Ramos — Artificial Intelligence and Computer Vision Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -36,7 +35,6 @@ METHODOLOGY   Reproducible pipelines, cost-sensitive recall calibration, explain
 ## II. Flagship Engineering Systems
 
 <p align="center">
-  <img src="assets/flagship-systems.svg" alt="Flagship Engineering Systems Architecture" width="100%" />
 </p>
 
 | System | Domain | Core Architecture & Stack | Empirical Benchmarks & Capabilities |
@@ -53,7 +51,6 @@ METHODOLOGY   Reproducible pipelines, cost-sensitive recall calibration, explain
 ## III. Technical Competency & Stack Matrix
 
 <p align="center">
-  <img src="assets/competency-matrix.svg" alt="Technical Competency Matrix" width="100%" />
 </p>
 
 | Layer | Technologies & Methodologies |
