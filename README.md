@@ -4,7 +4,7 @@ Estudiante de Ingeniería en IA (ICE, 2025–2028), en Juárez, Nuevo León. Me 
 
 Tengo 32 repositorios públicos (verificado el 27 de noviembre de 2026, incluyendo este perfil). Abajo están los 4 proyectos que mejor muestran mi trabajo; el resto está en [github.com/Alfredo-ctrl?tab=repositories](https://github.com/Alfredo-ctrl?tab=repositories).
 
-- LinkedIn: [linkedin.com/in/alfredo-ramos-olivan-07751a3a5](https://linkedin.com/in/alfredo-ramos-olivan-07751a3a5)
+- LinkedIn: [linkedin.com/in/alfredo-ramos-olivan](https://linkedin.com/in/alfredo-ramos-olivan)
 - Email: [alfredooliva765498@gmail.com](mailto:alfredooliva765498@gmail.com)
 - GitHub: [github.com/Alfredo-ctrl](https://github.com/Alfredo-ctrl)
 
