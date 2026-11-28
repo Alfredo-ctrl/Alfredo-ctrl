@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en IA (ICE, 2025–2028), en Juárez, Nuevo León. Me interesa la visión por computador y el machine learning aplicado a problemas reales: inspección de piezas, inventario en tienda, riesgo de crédito.
 
-Tengo 32 repositorios públicos (verificado el 27 de noviembre de 2026, incluyendo este perfil). Abajo están los 4 proyectos que mejor muestran mi trabajo; el resto está en [github.com/Alfredo-ctrl?tab=repositories](https://github.com/Alfredo-ctrl?tab=repositories).
+Tengo 32 repositorios públicos, incluyendo este perfil. Abajo están los 4 proyectos que mejor muestran mi trabajo; el resto está en [github.com/Alfredo-ctrl?tab=repositories](https://github.com/Alfredo-ctrl?tab=repositories).
 
 - LinkedIn: [linkedin.com/in/alfredo-ramos-olivan](https://linkedin.com/in/alfredo-ramos-olivan)
 - Email: [alfredooliva765498@gmail.com](mailto:alfredooliva765498@gmail.com)
@@ -16,25 +16,21 @@ Detección de defectos en piezas fundidas (impellers de bombas sumergibles). El 
 
 Qué hice: un pipeline en TensorFlow/Keras que evalúa 5 arquitecturas en progresión, de un MLP a una CNN propia y a fine-tuning de MobileNetV2 preentrenado en ImageNet (últimas 30 capas descongeladas, lr 1e-4), sobre el dataset de fundición de Kaggle (6,633 imágenes de entrenamiento, 715 de prueba). Incluye curvas de entrenamiento, matrices de confusión y una UI en Streamlit.
 
-Límite: las cifras de precisión que publicaba antes no tenían un reporte de evaluación enlazado, así que las quité hasta tenerlo.
+Estado actual: pipeline entrenado con curvas y matrices de confusión; siguiente paso: publicar un reporte de evaluación reproducible en el repo.
 
 ### proyecto-retail
 
 Inventario de anaqueles en tienda con visión por computador (proyecto de Samsung Innovation Campus, Equipo Bisontitos). Usa YOLOv8 preentrenado en COCO con un mapeo manual de clases COCO a productos de retail mexicano, API en FastAPI y un gemelo 3D en Three.js con datos reales de detección.
 
-Antes se llamaba peoyecto-retail por un typo; GitHub redirige el nombre viejo.
+Límite: el detector es un modelo preentrenado, no entrenado en productos de la tienda.
 
-Límite: el detector es un modelo preentrenado, no entrenado en productos de la tienda. Las métricas de precisión y FPS que publicaba antes se retiraron porque no eran reproducibles.
+### credit-risk-ml-pipeline
 
-### defect-vision-studio
-
-Prototipo para inspeccionar piezas: clasifica OK/defectuosa y muestra dónde con un heatmap. Hoy el clasificador es una heurística de luminancia y varianza (sin modelo entrenado) y el heatmap es un blob gaussiano sobre el punto más oscuro, no Grad-CAM.
-
-La UI web, el CLI y la API en FastAPI son trabajo real. El siguiente paso es entrenar un clasificador de verdad y ahí sí implementar Grad-CAM.
+Scoring de riesgo de crédito con scikit-learn sobre el dataset German Credit: preprocesado sin fuga de datos, 4 modelos comparados con validación cruzada estratificada, PCA y K-Means para segmentación no supervisada.
 
 ### ia-oculta
 
-CLI en Node que detecta prompt injections ocultas, caracteres zero-width y payloads adversos en texto. Es el único repo con tests (3, y pasan).
+CLI en Node que detecta prompt injections ocultas, caracteres zero-width y payloads adversos en texto. Incluye suite inicial de pruebas automatizadas.
 
 ## Lo que uso
 
@@ -46,7 +42,7 @@ Lo que mis repos demuestran, no una lista de deseos:
 
 ## Otros proyectos
 
-- [credit-risk-ml-pipeline](https://github.com/Alfredo-ctrl/credit-risk-ml-pipeline) — scoring de riesgo de crédito con scikit-learn (German Credit): preprocesado sin fuga, 4 modelos comparados con validación cruzada estratificada, PCA y K-Means.
+- [defect-vision-studio](https://github.com/Alfredo-ctrl/defect-vision-studio) — prototipo de inspección visual con arquitectura completa (web, CLI y FastAPI) y una heurística de luminancia y varianza como baseline; siguiente hito: clasificador entrenado y Grad-CAM real.
 - [neural-style-transfer-api](https://github.com/Alfredo-ctrl/neural-style-transfer-api) — transferencia de estilo con VGG19 servida por FastAPI con trabajos asíncronos.
 - [vision-document-scanner](https://github.com/Alfredo-ctrl/vision-document-scanner) — escaneo de documentos con OpenCV: bordes Canny y homografía de 4 puntos (CLI).
 - [signalforge-ai](https://github.com/Alfredo-ctrl/signalforge-ai) — detección de anomalías en series de tiempo con mediana y MAD; demo web local.
