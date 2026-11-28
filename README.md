@@ -57,7 +57,7 @@ Lo que mis repos demuestran, no una lista de deseos:
 - [briefsmith](https://github.com/Alfredo-ctrl/briefsmith) — generador de especificaciones técnicas a partir de requisitos.
 - [lifepilot](https://github.com/Alfredo-ctrl/lifepilot) — planificación diaria (web + CLI).
 - [motionforge](https://github.com/Alfredo-ctrl/motionforge) — builder de animaciones GSAP con generación de código.
-- [aura-motion-kit](https://github.com/Alfredo-ctrl/aura-motion-kit) — demo de micro-interacciones y motion en CSS/JS.
+- [aura-motion-demo](https://github.com/Alfredo-ctrl/aura-motion-demo) — demo de micro-interacciones y motion en CSS/JS.
 - [excel-maniobras-descarga](https://github.com/Alfredo-ctrl/excel-maniobras-descarga) — Excel con fórmulas para registrar maniobras de descarga (encargo real, LOBA).
 - [conaempleo-showcase](https://github.com/Alfredo-ctrl/conaempleo-showcase) — referencia pública de la plataforma CONAEMPLEO (frontend bilingüe, multi-rol).
 - [forge](https://github.com/Alfredo-ctrl/forge) — suite de 12 herramientas CLI en Python para trabajar con archivos (imagen, video, audio, PDF, CSV, QR…), con hub en [alfredo-ctrl.github.io/forge](https://alfredo-ctrl.github.io/forge/).
