@@ -18,11 +18,11 @@ Qué hice: un pipeline en TensorFlow/Keras que evalúa 5 arquitecturas en progre
 
 Límite: las cifras de precisión que publicaba antes no tenían un reporte de evaluación enlazado, así que las quité hasta tenerlo.
 
-### peoyecto-retail
+### proyecto-retail
 
 Inventario de anaqueles en tienda con visión por computador (proyecto de Samsung Innovation Campus, Equipo Bisontitos). Usa YOLOv8 preentrenado en COCO con un mapeo manual de clases COCO a productos de retail mexicano, API en FastAPI y un gemelo 3D en Three.js con datos reales de detección.
 
-El repo se llama `peoyecto-retail` por un typo; pendiente renombrarlo a `proyecto-retail` (GitHub redirige el nombre viejo).
+Antes se llamaba peoyecto-retail por un typo; GitHub redirige el nombre viejo.
 
 Límite: el detector es un modelo preentrenado, no entrenado en productos de la tienda. Las métricas de precisión y FPS que publicaba antes se retiraron porque no eran reproducibles.
 
