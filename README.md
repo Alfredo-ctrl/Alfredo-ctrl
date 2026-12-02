@@ -28,9 +28,7 @@ Límite: el detector es un modelo preentrenado, no entrenado en productos de la 
 
 Scoring de riesgo de crédito con scikit-learn sobre el dataset German Credit: preprocesado sin fuga de datos, 4 modelos comparados con validación cruzada estratificada, PCA y K-Means para segmentación no supervisada.
 
-### ia-oculta
-
-CLI en Node que detecta prompt injections ocultas, caracteres zero-width y payloads adversos en texto. Incluye suite inicial de pruebas automatizadas.
+### estela — Navegador construido desde cero en Rust: parser de HTML a DOM, CSS, layout y pintado propios; es el proyecto principal en curso.
 
 ## Lo que uso
 
