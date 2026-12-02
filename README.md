@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en IA (ICE, 2025–2028), en Juárez, Nuevo León. Me interesa la visión por computador y el machine learning aplicado a problemas reales: inspección de piezas, inventario en tienda, riesgo de crédito.
 
-Tengo 32 repositorios públicos, incluyendo este perfil. Abajo están los 4 proyectos que mejor muestran mi trabajo; el resto está en [github.com/Alfredo-ctrl?tab=repositories](https://github.com/Alfredo-ctrl?tab=repositories).
+Tengo 33 repositorios públicos, incluyendo este perfil. Abajo están los 6 proyectos que mejor muestran mi trabajo; el resto está en [github.com/Alfredo-ctrl?tab=repositories](https://github.com/Alfredo-ctrl?tab=repositories).
 
 - LinkedIn: [linkedin.com/in/alfredo-ramos-olivan](https://linkedin.com/in/alfredo-ramos-olivan)
 - Email: [alfredooliva765498@gmail.com](mailto:alfredooliva765498@gmail.com)
@@ -16,7 +16,7 @@ Detección de defectos en piezas fundidas (impellers de bombas sumergibles). El 
 
 Qué hice: un pipeline en TensorFlow/Keras que evalúa 5 arquitecturas en progresión, de un MLP a una CNN propia y a fine-tuning de MobileNetV2 preentrenado en ImageNet (últimas 30 capas descongeladas, lr 1e-4), sobre el dataset de fundición de Kaggle (6,633 imágenes de entrenamiento, 715 de prueba). Incluye curvas de entrenamiento, matrices de confusión y una UI en Streamlit.
 
-Estado actual: pipeline entrenado con curvas y matrices de confusión; siguiente paso: publicar un reporte de evaluación reproducible en el repo.
+Estado actual: pipeline entrenado con curvas y matrices de confusión; el esqueleto del reporte de evaluación reproducible ya está en el repo (evaluation_report.md); falta correrlo con el dataset de Kaggle para llenar los resultados.
 
 ### proyecto-retail
 
